@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unidad Educativa "Hispano América" - Generador de IP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="main-header">
+        <h1>UNIDAD EDUCATIVA "HISPANO AMÉRICA"</h1>
+        <img src="logo_colegio.png" alt="Logo Colegio" class="logo-img" />
+      </header>
+
+      <div class="top-section">
+        <div class="panel clases-panel">
+          <h3>CLASES DE IP</h3>
+          <p class="subtitle">SELECCIONE UNA CLASE DE IP</p>
+          <div class="options-group">
+            <p>TIPOS :</p>
+            <label class="radio-container">
+              <input type="radio" name="claseIP" id="option_a" value="1" />
+              <span class="radio-label">CLASE DE IP A</span>
+            </label>
+            <label class="radio-container">
+              <input type="radio" name="claseIP" id="option_b" value="2" />
+              <span class="radio-label">CLASE DE IP B</span>
+            </label>
+            <label class="radio-container">
+              <input type="radio" name="claseIP" id="option_c" value="3" />
+              <span class="radio-label">CLASE DE IP C</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="panel range-panel">
+          <img
+            src="banner_computadora.jpg"
+            alt="Banner Computadora"
+            class="banner-img"
+          />
+
+          <h3>RANGO DE IP SELECCIONADA</h3>
+          <div class="range-fields">
+            <div>
+              <label>DESDE</label>
+              <div id="lbldesde" class="lbl-box"></div>
+            </div>
+            <div>
+              <label>HASTA</label>
+              <div id="lblhasta" class="lbl-box"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel input-panel">
+          <h3>INGRESE DIRECCION IP</h3>
+          <fieldset class="verification-fieldset">
+            <legend>VERIFICACION DE IP INGRESADA</legend>
+            <div class="octetos-container">
+              <input
+                type="text"
+                id="octeto1"
+                class="octeto"
+                maxlength="3"
+                placeholder="0"
+              />
+              <span class="dot">.</span>
+              <input
+                type="text"
+                id="octeto2"
+                class="octeto"
+                maxlength="3"
+                placeholder="0"
+              />
+              <span class="dot">.</span>
+              <input
+                type="text"
+                id="octeto3"
+                class="octeto"
+                maxlength="3"
+                placeholder="0"
+              />
+              <span class="dot">.</span>
+              <input
+                type="text"
+                id="octeto4"
+                class="octeto"
+                maxlength="3"
+                placeholder="0"
+              />
+              <button type="button" id="cmdverificar" class="btn-verify">
+                VERIFICAR IP
+              </button>
+            </div>
+          </fieldset>
+
+          <div class="generate-count-row">
+            <label for="txtcuantas">CUANTAS IP DESEA GENERAR:</label>
+            <input
+              type="text"
+              id="txtcuantas"
+              class="txt-cuantas"
+              maxlength="5"
+            />
+          </div>
+
+          <div class="action-buttons">
+            <button type="button" id="cmdgenerar" class="btn-action">
+              <span class="icon">⚙️</span> GENERAR
+            </button>
+            <button type="button" id="cmdborrar" class="btn-action">
+              <span class="icon">🗑️</span> BORRAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-section">
+        <div class="sidebar-info">
+          <h3>IP GENERADAS</h3>
+          <p>DIRECCION INGRESADA</p>
+          <div id="lblIP" class="lbl-sidebar"></div>
+          <div id="lblMASCARA" class="lbl-sidebar"></div>
+          <div id="lblINICIO" class="lbl-sidebar"></div>
+
+          <button type="button" id="cmdSalir" class="btn-salir">
+            <span class="exit-icon">🚪➡️</span> SALIR
+          </button>
+        </div>
+
+        <div class="results-table-container">
+          <div class="table-header">GENERACION DE IP</div>
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th>NUMERO DE IP GENERADAS</th>
+                <th>SUBREDES</th>
+                <th>PRIMERA IP DISPONIBLE</th>
+                <th>ULTIMA IP DISPONIBLE</th>
+                <th>BROADCAST</th>
+                <th>MASCARA DE SUBRED</th>
+              </tr>
+            </thead>
+            <tbody id="results-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
